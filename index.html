@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- META PIXEL BASE CODE: להדביק כאן [חסר] -->
 <title>מוקאפ דף נחיתה - Architect המיתוג</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&display=swap" rel="stylesheet">
@@ -298,7 +297,26 @@
   .cta-row { text-align: center; margin-top: 28px; }
   .cta-dark { background: #000; color: #fff; border-color: #000; }
   .cta-dark:hover { background: var(--pink); color: #000; border-color: var(--pink); }</style>
-</head>
+<!-- meta-pixel:start -->
+<script>
+(function () {
+  var local = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  if (!local) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1112724945094570');
+    fbq('track', 'PageView');
+  }
+  // אירוע Lead נשלח רק בדף ההרשמה בסמוב, אחרי שליחה מוצלחת של הטופס
+  window.trackLead = function () {
+    if (window.fbq) fbq('track', 'Lead');
+  };
+})();
+</script>
+<!-- meta-pixel:end --></head>
 <body>
 
 <!-- 1. מסך ראשון -->

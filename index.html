@@ -296,7 +296,16 @@
   .deal-cta:hover { background: #fff; color: #000; border-color: #fff; }
   .cta-row { text-align: center; margin-top: 28px; }
   .cta-dark { background: #000; color: #fff; border-color: #000; }
-  .cta-dark:hover { background: var(--pink); color: #000; border-color: var(--pink); }</style>
+  .cta-dark:hover { background: var(--pink); color: #000; border-color: var(--pink); }
+  .join { padding: 44px 18px 52px; }
+  .join .formbox { margin: 0 auto; }
+  .join .formbox h3 { text-align: center; }
+  .join .note { text-align: center; }
+  .err { color: #b00020; font-weight: 700; margin: 8px 0 0; display: none; }
+  .hp { display: none; }
+  .wa-hero { display: block; width: fit-content; margin: 14px auto 0; color: #fff; font-weight: 700; font-size: 18px; }
+  .wa-float { position: fixed; left: 16px; bottom: 16px; z-index: 50; background: #25D366; color: #000; font-weight: 700; font-size: 17px; padding: 12px 20px; border-radius: 40px; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+</style>
 <!-- meta-pixel:start -->
 <script>
 (function () {
@@ -326,12 +335,28 @@
     <h1>הופכים מעצבים לארכיטקטים של מותגים</h1>
     <div class="tag">הקורס שהופך עסק<br>לממותג ומעוצב</div>
     <div class="sub">קורס Architect המיתוג | 8 מפגשי זום פרונטליים</div>
-    <a class="btn" href="https://lp.vp4.me/sf75">השארת פרטים לבדיקת התאמה</a>
+    <a class="btn" href="#join">השארת פרטים לבדיקת התאמה</a>
+    <a class="wa-hero" href="https://wa.me/972526071189?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A7%D7%95%D7%A8%D7%A1%20Architect%20%D7%94%D7%9E%D7%99%D7%AA%D7%95%D7%92">או שלחו הודעה בוואטסאפ</a>
     <div class="dates">המפגשים בימי שלישי, 20:00 עד 22:30</div>
   </div>
 </section>
 
 <!-- 2. פתיחה -->
+<section class="pink join" id="join">
+  <div class="formbox">
+    <h3>השאירו פרטים ונחזור אליכם</h3>
+    <div id="lead">
+      <label for="n">שם</label><input id="n" type="text" autocomplete="name">
+      <label for="t">טלפון</label><input id="t" type="tel" autocomplete="tel">
+      <label for="e">אימייל</label><input id="e" type="email" autocomplete="email">
+      <div class="hp" aria-hidden="true"><input id="website" tabindex="-1" autocomplete="off"></div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" id="send" type="button">השארת פרטים לבדיקת התאמה</button>
+    </div>
+    <p class="note">ללא תשלום</p>
+  </div>
+</section>
+
 <section class="grid-bg intro">
   <div class="wrap">
     <p class="big">היום כל אחד יכול להוציא גרפיקה בשנייה בעזרת בינה מלאכותית, אבל הרבה מהתוצרים נראים <mark>אותו דבר</mark>: גנריים, בלי נשמה ובלי אסטרטגיה.</p>
@@ -413,7 +438,7 @@
 <section class="grid-bg showcase">
   <div class="wrap">
     <img src="https://hasidim12.github.io/architect-landing/assets/course-mockup.jpg" alt="הקורס: מפגשי זום, ספר מותג, ערכות ותרגולים">
-    <div class="cta-row"><a class="btn cta-dark" href="https://lp.vp4.me/sf75">השארת פרטים לבדיקת התאמה</a></div>
+    <div class="cta-row"><a class="btn cta-dark" href="#join">השארת פרטים לבדיקת התאמה</a></div>
   </div>
 </section>
 
@@ -534,7 +559,7 @@
       <p class="deal-inst">270 × 10 כולל מע&quot;מ בתשלומים</p>
       <p class="deal-val">על שווי התוכנית המלאה + הבונוסים</p>
       <p class="scarce">*פתחנו רק כמה מקומות בודדים במחזור הקרוב. ברגע שהם ייתפסו, ההרשמה תיסגר. המחיר הזה תקף לזמן מוגבל.</p>
-      <a class="btn deal-cta" href="https://lp.vp4.me/sf75">השארת פרטים לבדיקת התאמה</a>
+      <a class="btn deal-cta" href="#join">השארת פרטים לבדיקת התאמה</a>
       <div class="meta">נפגשים בימי שלישי בערב 20:00 עד 22:30</div>
     </div>
   </div>
@@ -597,6 +622,28 @@
       el.classList.add('rv'); io.observe(el);
     });
   })();
+</script>
+<a class="wa-float" href="https://wa.me/972526071189?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A7%D7%95%D7%A8%D7%A1%20Architect%20%D7%94%D7%9E%D7%99%D7%AA%D7%95%D7%92">וואטסאפ</a>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var btn = $('send'), err = $('err'), label = btn.textContent, busy = false;
+  var preview = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  function fail(t) { busy = false; btn.disabled = false; btn.textContent = label; err.textContent = t; err.style.display = 'block'; }
+  function submit() {
+    if (busy || $('website').value) return;
+    var name = $('n').value.trim(), phone = $('t').value, email = $('e').value.trim();
+    if (name.length < 2 || phone.replace(/\D/g, '').length < 9 || !/^\S+@\S+\.\S+$/.test(email)) return fail('נא למלא שם, טלפון ואימייל תקינים.');
+    if (preview) return fail('זו תצוגה בלבד, הפרטים לא נשלחו.');
+    err.style.display = 'none'; busy = true; btn.disabled = true; btn.textContent = 'שולחים...';
+    fetch('https://architect-lead-api.vercel.app/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: name, phone: phone, email: email, website: '' }) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; }); })
+      .then(function () { if (window.trackLead) trackLead(); setTimeout(function () { location.href = 'https://lp.vp4.me/sf71'; }, 400); })
+      .catch(function () { fail('משהו השתבש בשליחה. נסו שוב בעוד רגע.'); });
+  }
+  btn.addEventListener('click', submit);
+  $('lead').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+})();
 </script>
 </body>
 </html>
